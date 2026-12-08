@@ -5,8 +5,7 @@
 Claris is an open-source Python framework for turning LangChain and LangGraph workflows into interactive, production-ready applications. Build, customize, run, and deploy AI applications using a simple Python API, without building the frontend or backend from scratch.
 
 > **Release status: 0.1.0 (alpha)**
->
-> This first release is an early runtime foundation. It can wrap Python objects and LangChain Runnables that expose `invoke()` or `ainvoke()` in a small web application. It is not production-ready. Graph-specific state handling, streaming, conversation sessions, uploads, authentication, persistence, and deployment tooling are not implemented yet.
+
 
 ## Install
 
